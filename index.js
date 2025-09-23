@@ -6,6 +6,14 @@ let inventory = [
     {
         name: "pants",
         quantity: 3
+    },
+    {
+        name: "socks",
+        quantity: 3
+    },
+    {
+        name: "shirts",
+        quantity: 3
     }
 
 ]
@@ -34,10 +42,6 @@ function addProduct(product) {
         console.log(product.name + " added to inventory");
     }
 }
-
-addProduct({name: "sandals", quantity: 5})
-addProduct({name: "pants", quantity: 2})
-console.log(inventory)
 
 function removeProduct(name, quantity) {
     let found = false;
