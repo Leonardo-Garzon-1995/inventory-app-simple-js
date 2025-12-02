@@ -73,3 +73,11 @@ function removeProduct(name, quantity) {
         console.log(`${name} not found`);
     }
 }
+
+function showInventory() {
+    console.log("Inventory:");
+    for (let item of inventory) {
+        console.log(`${item.name}: ${item.quantity}`);
+    }
+}
+
